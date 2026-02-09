@@ -35,7 +35,14 @@ const features = [
         </div>
       </div>
     </header>
-
+    <div class="mx-auto max-w-7xl block xs:hidden text-center">BASE (<32rem)</div>
+    <div class="mx-auto max-w-7xl hidden xs:block sm:hidden text-center">XS (32rem)</div>
+    <div class="mx-auto max-w-7xl hidden sm:block md:hidden text-center">SM (40rem)</div>
+    <div class="mx-auto max-w-7xl hidden md:block lg:hidden text-center">MD (48rem)</div>
+    <div class="mx-auto max-w-7xl hidden lg:block xl:hidden text-center">LG (64rem)</div>
+    <div class="mx-auto max-w-7xl hidden xl:block 2xl:hidden text-center">XL (80rem)</div>
+    <div class="mx-auto max-w-7xl hidden 2xl:block desktop:hidden text-center">2XL (96rem)</div>
+    <div class="mx-auto max-w-7xl hidden desktop:block text-center">3XL (112rem)</div>
     <!-- Hero -->
     <section class="bg-linear-to-br from-blue-50 to-indigo-100">
       <div class="max-w-7xl mx-auto px-4 py-20">
@@ -47,7 +54,7 @@ const features = [
             Moderní řešení pro vaše projekty s Vue.js a Tailwind CSS
           </p>
           <div class="flex gap-4 justify-center">
-            <button class="px-8 py-3 bg-olive-500 text-white rounded-lg font-semibold hover:bg-indigo-700">
+            <button class="px-8 py-3 bg-indigo-600 text-white rounded-lg font-semibold hover:bg-indigo-700">
               Začít zdarma
             </button>
             <button class="px-8 py-3 bg-white text-indigo-600 rounded-lg font-semibold border-2 border-indigo-600 hover:bg-gray-50">

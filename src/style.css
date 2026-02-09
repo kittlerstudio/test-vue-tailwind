@@ -1,10 +1,8 @@
 @import "tailwindcss";
 
 @theme {
-  --font-gambarino: 'Gambarino', 'Arial', sans-serif;
-  --font-editorial: 'EditorialOld-Ultralight', 'Arial', sans-serif;
-  --font-switzer: 'Switzer-Variable', 'Arial', sans-serif;
-  --font-spinnaker: 'Spinnaker', 'Arial', sans-serif;
+  --breakpoint-xs: 32rem;
+  --breakpoint-3xl: 112rem;
 
   --color-grey-50: #f1f1f1; /* main light */
   --color-grey-100: #e2e2e2;
@@ -17,53 +15,19 @@
   --color-grey-800: #303030;
   --color-grey-900: #1b1b1b;
   --color-grey-950: #111111; /* main dark */
-
-  --color-sand-50: #e3dccd;
-  --color-sand-100: #ded7c6;
-  --color-sand-200: #d2cbbb;
-  --color-sand-300: #cac3b4;
-  --color-sand-400: #bfb8a9;
-  --color-sand-500: #b4aea0; /* main sand */
-  --color-sand-600: #989387;
-  --color-sand-700: #7e796f;
-  --color-sand-800: #615e56;
-  --color-sand-900: #494640;
-  --color-sand-950: #3d3b36;
-
-  --color-ivory-50: #eeeee6; /* main ivory */
-  --color-ivory-100: #e3e3d6;
-  --color-ivory-200: #cccdbe;
-  --color-ivory-300: #b6b7a6;
-  --color-ivory-400: #a3a591;
-  --color-ivory-500: #8e907b;
-  --color-ivory-600: #797b66;
-  --color-ivory-700: #646851;
-  --color-ivory-800: #535741;
-  --color-ivory-900: #40442f;
-  --color-ivory-950: #373b25;
-
-  --color-olive-50: #f7f6f2; /* main olive */
-  --color-olive-100: #eeebdc;
-  --color-olive-200: #d9d5bf;
-  --color-olive-300: #c2bfa8;
-  --color-olive-400: #aca991;
-  --color-olive-500: #949279;
-  --color-olive-600: #7f7d64;
-  --color-olive-700: #6b6950;
-  --color-olive-800: #57563e;
-  --color-olive-900: #44432c;
-  --color-olive-950: #3A3A23; /* dark background */
 }
 
 @layer base {
   * {
-    margin: 0;
-    padding: 0;
     box-sizing: border-box;
   }
 
   html {
     scroll-behavior: smooth;
+  }
+
+  button {
+    cursor: pointer;
   }
 
   body {
